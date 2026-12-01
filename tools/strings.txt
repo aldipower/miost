@@ -1,0 +1,396 @@
+# KEY @@ English @@ German   (UTF-8; `...` keeps blanks; | separates buttons)
+
+M_DESK @@ MioST @@ MioST
+M_FILE @@ File @@ Datei
+M_DEVICE @@ Device @@ Gerät
+M_VIEW @@ View @@ Ansicht
+M_OPTIONS @@ Options @@ Optionen
+
+MI_ABOUT @@ About MioST... @@ Über MioST...
+MI_CONNECT @@ Connect device @@ Gerät verbinden
+MI_DEMO @@ Demo mode (simulated mioXL) @@ Demo-Modus (simulierter mioXL)
+MI_BACKUP @@ Backup to file... @@ In Datei sichern...
+MI_RESTORE @@ Restore from file... @@ Aus Datei wiederherstellen...
+MI_QUIT @@ Quit @@ Beenden
+MI_INFO @@ Device info... @@ Geräteinfo...
+MI_PRESETS @@ Presets... @@ Presets...
+MI_SAVE @@ Save preset @@ Preset speichern
+MI_REVERT @@ Revert preset @@ Preset neu laden
+MI_NETWORK @@ Network... @@ Netzwerk...
+MI_USBHOST @@ USB host... @@ USB-Host...
+MI_USBDEV @@ USB device... @@ USB-Device...
+MI_RESET @@ Reset settings... @@ Einstellungen zurücksetzen...
+MI_REBOOT @@ Restart device... @@ Gerät neu starten...
+MI_FACTORY @@ Factory reset... @@ Werkseinstellungen...
+MI_BOOTLOADER @@ Restart into bootloader... @@ Neustart in Bootloader...
+MI_SHUTDOWN @@ Switch device off... @@ Gerät ausschalten...
+MI_PORTS @@ Ports @@ Ports
+MI_ROUTING @@ Routing @@ Routing
+MI_FILTERS @@ Filters & remaps @@ Filter & Remaps
+MI_RELOAD @@ Reload from device @@ Vom Gerät neu lesen
+MI_INACTIVE @@ Show inactive ports @@ Inaktive Ports zeigen
+MI_ACTIVITY @@ Activity LEDs @@ Aktivitäts-LEDs
+MI_LIVE @@ Live updates from device @@ Live-Abgleich mit Gerät
+MI_ENGLISH @@ English @@ English
+MI_GERMAN @@ Deutsch @@ Deutsch
+
+T_PORTS @@ Ports @@ Ports
+T_ROUTING @@ Routing @@ Routing
+T_FILTERS @@ Filters & remaps @@ Filter & Remaps
+W_NODEV @@ No device connected. @@ Kein Gerät verbunden.
+W_NODEV2 @@ Use File > Connect device, or try the Demo mode. @@ Datei > Gerät verbinden, oder den Demo-Modus probieren.
+W_NOPORTS @@ No active ports. @@ Keine aktiven Ports.
+
+H_PORT @@ Port @@ Port
+H_NAME @@ Name @@ Name
+H_IN @@ In @@ Ein
+H_OUT @@ Out @@ Aus
+H_FILTER @@ Filter @@ Filter
+H_REMAP @@ Remap @@ Remap
+H_STATUS @@ Status @@ Status
+
+G_DIN @@ DIN MIDI @@ DIN-MIDI
+G_USBD @@ USB device (to computer) @@ USB-Device (zum Computer)
+G_USBH @@ USB host (USB-MIDI devices) @@ USB-Host (USB-MIDI-Geräte)
+G_ETH @@ Network (RTP-MIDI sessions) @@ Netzwerk (RTP-MIDI-Sessions)
+G_CTRL @@ Control @@ Steuerung
+
+ST_CONNECTED @@ connected @@ verbunden
+ST_NOTCONN @@ not connected @@ nicht verbunden
+ST_INACTIVE @@ inactive @@ inaktiv
+ST_RESERVED @@ (%s) @@ (%s)
+ST_SESSION @@ → %s @@ → %s
+ST_MIOST @@ MioST (this Atari) @@ MioST (dieser ST)
+ST_PRESETSEL @@ preset selector @@ Preset-Umschalter
+
+INFO_FMT @@ %s  ·  Preset %d: %s%s  ·  via %s @@ %s  ·  Preset %d: %s%s  ·  über %s
+INFO_MOD @@ ` (modified)` @@ ` (geändert)`
+INFO_OFFLINE @@ No device - File > Connect device, or Demo mode @@ Kein Gerät - Datei > Gerät verbinden, oder Demo-Modus
+INFO_DEMO @@ DEMO @@ DEMO
+INFO_REBOOT @@ `  ·  restart pending` @@ `  ·  Neustart nötig`
+
+RT_HINT @@ Click toggles a route, drag paints. Rows: from (input), columns: to (output). @@ Klick schaltet um, Ziehen malt. Zeilen: von (Eingang), Spalten: nach (Ausgang).
+RT_CELL @@ %s → %s: %s @@ %s → %s: %s
+RT_ON @@ routed @@ verbunden
+RT_OFF @@ not routed @@ nicht verbunden
+RT_SAVING @@ Sending routing ... @@ Sende Routing ...
+RT_SWAP @@ Swap @@ Tauschen
+
+FL_LOADING @@ Reading channel settings ... %d of %d ports @@ Lese Kanaleinstellungen ... %d von %d Ports
+FL_NONE @@ No filters or remaps are set. Double-click a port on the Ports tab to add some. @@ Keine Filter oder Remaps gesetzt. Doppelklick auf einen Port (Reiter Ports) zum Einrichten.
+FL_HINT @@ Double-click a line to edit. @@ Doppelklick auf eine Zeile zum Bearbeiten.
+FL_IN @@ In @@ Ein
+FL_OUT @@ Out @@ Aus
+FL_SYS @@ System: @@ System:
+FL_CH @@ Ch %s: @@ Kanal %s:
+FL_REMAP @@ Ch %d → %d: @@ Kanal %d → %d:
+FL_ALLEV @@ all messages @@ alle Meldungen
+FL_OFF @@ (switched off) @@ (abgeschaltet)
+
+EV_NOTEOFF @@ Note Off @@ Note Off
+EV_NOTEON @@ Note On @@ Note On
+EV_POLYAT @@ Poly AT @@ Poly-AT
+EV_CC @@ Control Ch. @@ Controller
+EV_PC @@ Program Ch. @@ Progr.-Wechsel
+EV_CHAT @@ Channel AT @@ Kanal-AT
+EV_PB @@ Pitch Bend @@ Pitch Bend
+
+EVS_NOTEOFF @@ N.Off @@ N.Off
+EVS_NOTEON @@ N.On @@ N.On
+EVS_POLYAT @@ PolyAT @@ PolyAT
+EVS_CC @@ CC @@ CC
+EVS_PC @@ PC @@ PC
+EVS_CHAT @@ ChanAT @@ KanAT
+EVS_PB @@ Bend @@ Bend
+
+SY_CLOCK @@ Clock @@ Clock
+SY_START @@ Start @@ Start
+SY_CONT @@ Continue @@ Continue
+SY_STOP @@ Stop @@ Stop
+SY_MTC @@ MTC @@ MTC
+SY_SPP @@ Song Pos. @@ Song Pos.
+SY_SONGSEL @@ Song Sel. @@ Song Sel.
+SY_TUNE @@ Tune Req. @@ Tune Req.
+SY_ASENSE @@ Act. Sense @@ Act. Sense
+SY_RESET @@ Reset @@ Reset
+SY_SYSEX @@ SysEx @@ SysEx
+
+B_OK @@ OK @@ OK
+B_CANCEL @@ Cancel @@ Abbruch
+B_CLOSE @@ Close @@ Schließen
+B_YESNO @@ Yes|No @@ Ja|Nein
+B_OKONLY @@ OK @@ OK
+
+PD_TITLE @@ Port %d: %s @@ Port %d: %s
+PD_CHLOADING @@ Reading channel settings ... @@ Lese Kanaleinstellungen ...
+PD_GENERAL @@ General @@ Allgemein
+PD_FILTERS @@ Filters @@ Filter
+PD_REMAP @@ Remap @@ Remap
+PD_SESSION @@ Session @@ Session
+PD_SELECTOR @@ Selector @@ Umschalter
+PD_NAME @@ Name: @@ Name:
+PD_NAMEOUT @@ Output: @@ Ausgang:
+PD_SEPNAME @@ Separate name for output @@ Eigener Name für Ausgang
+PD_USBDNAME @@ Name at computer: @@ Name am Computer:
+PD_ACTIVE @@ Port active @@ Port aktiv
+PD_INEN @@ Input on @@ Eingang an
+PD_OUTEN @@ Output on @@ Ausgang an
+PD_RUNSTAT @@ Running status @@ Running Status
+PD_TYPE @@ Type: @@ Typ:
+PD_STATUS @@ Status: @@ Status:
+PD_HOSTED @@ Device: @@ Gerät:
+PD_RESERVED @@ Reserved for: @@ Reserviert für:
+PD_NONE @@ - @@ -
+PD_DIR @@ Direction: @@ Richtung:
+PD_DIR_IN @@ Input @@ Eingang
+PD_DIR_OUT @@ Output @@ Ausgang
+PD_SYSMSG @@ System messages - selected ones are blocked: @@ Systemmeldungen - markierte werden gesperrt:
+PD_CHMSG @@ Channel messages - selected ones are blocked: @@ Kanalmeldungen - markierte werden gesperrt:
+PD_CLEAR @@ Block nothing @@ Nichts sperren
+PD_REMAPHDR @@ Target channel per source channel and message type: @@ Zielkanal je Quellkanal und Meldungstyp:
+PD_RESETMAP @@ No remaps @@ Keine Remaps
+PD_SAME @@ = @@ =
+PD_CHANNEL @@ Channel @@ Kanal
+PD_NOOUT @@ This port has no output. @@ Dieser Port hat keinen Ausgang.
+PD_NOIN @@ This port has no input. @@ Dieser Port hat keinen Eingang.
+PD_SENDING @@ Sending port settings ... @@ Sende Port-Einstellungen ...
+PD_LOADING @@ Reading port settings ... @@ Lese Port-Einstellungen ...
+
+TY_DIN @@ DIN MIDI (in %d, out %d) @@ DIN-MIDI (Ein %d, Aus %d)
+TY_USBD @@ USB device port %d, MIDI port %d @@ USB-Device-Port %d, MIDI-Port %d
+TY_USBH @@ USB host %d, port %d @@ USB-Host %d, Port %d
+TY_ETH @@ Ethernet %d, RTP-MIDI session %d @@ Ethernet %d, RTP-MIDI-Session %d
+TY_CTRL @@ Control port %d @@ Steuerport %d
+
+SS_ENABLE @@ Session enabled @@ Session aktiv
+SS_RESPONDER @@ Responder - wait for connection @@ Responder - auf Verbindung warten
+SS_INITIATOR @@ Initiator - connect to: @@ Initiator - verbinden mit:
+SS_BYNAME @@ Bonjour name @@ Bonjour-Name
+SS_BYADDR @@ IP address @@ IP-Adresse
+SS_LOCAL @@ Session name: @@ Session-Name:
+SS_RNAME @@ Remote name: @@ Name Gegenstelle:
+SS_RIP @@ Remote IP: @@ IP Gegenstelle:
+SS_PORT @@ Port: @@ Port:
+SS_CONN @@ Connected to %s (%s:%u) @@ Verbunden mit %s (%s:%u)
+SS_NOCONN @@ Not connected @@ Nicht verbunden
+
+SL_PRESET @@ Preset selector @@ Preset-Umschalter
+SL_SCENE @@ Scene selector @@ Szenen-Umschalter
+SL_ENABLE @@ Enabled @@ Aktiv
+SL_PC @@ Program Change @@ Program Change
+SL_CC @@ Control Change no.: @@ Control Change Nr.:
+SL_PUSH @@ Push button @@ Taster
+SL_CONT @@ Continuous @@ Stufenlos
+SL_INVERT @@ Invert @@ Invertieren
+SL_RANGE @@ Min / Max / On: @@ Min / Max / Ein:
+SL_CHANNELS @@ Channels: @@ Kanäle:
+SL_HINT @@ Route MIDI to this port to switch presets. @@ MIDI an diesen Port routen, um Presets umzuschalten.
+
+PR_TITLE @@ Presets @@ Presets
+PR_NAME @@ Name: @@ Name:
+PR_LOAD @@ Load @@ Laden
+PR_SAVE @@ Save here @@ Hier speichern
+PR_RENAME @@ Rename @@ Umbenennen
+PR_HINT @@ Edits act at once but are lost at power off unless saved to a preset. @@ Änderungen wirken sofort, gehen aber beim Ausschalten verloren, wenn sie nicht in einem Preset gespeichert sind.
+PR_SCENE @@ Active scene: @@ Aktive Szene:
+PR_OVERWRITE @@ Overwrite preset %d "%s" with the current settings? @@ Preset %d "%s" mit den aktuellen Einstellungen überschreiben?
+PR_SAVED @@ Saved as preset %d. @@ Als Preset %d gespeichert.
+PR_NORENAME @@ This device cannot rename presets that are not loaded. Load it first. @@ Das Gerät kann nur das geladene Preset umbenennen. Bitte erst laden.
+PR_DISCARD @@ The current preset has unsaved changes. Discard them? @@ Das aktuelle Preset hat ungespeicherte Änderungen. Verwerfen?
+PR_DISCARDB @@ Discard|Cancel @@ Verwerfen|Abbruch
+
+DV_TITLE @@ Device information @@ Geräteinformationen
+DV_MODEL @@ Model: @@ Modell:
+DV_MFG @@ Manufacturer: @@ Hersteller:
+DV_SERIAL @@ Serial number: @@ Seriennummer:
+DV_FW @@ Firmware: @@ Firmware:
+DV_HW @@ Hardware: @@ Hardware:
+DV_NAME @@ Device name: @@ Gerätename:
+DV_CONN @@ Connected via: @@ Verbunden über:
+DV_PORTS @@ MIDI ports: @@ MIDI-Ports:
+DV_PORTSFMT @@ %d DIN, %d USB, %d host, %d RTP, %d control @@ %d DIN, %d USB, %d Host, %d RTP, %d Steuer
+DV_PRESETS @@ Presets: @@ Presets:
+DV_MODE @@ Mode: @@ Modus:
+DV_APP @@ normal operation @@ Normalbetrieb
+DV_BOOT @@ bootloader @@ Bootloader
+DV_SIZES @@ SysEx limits: @@ SysEx-Grenzen:
+DV_SIZESFMT @@ to device %d, from device %d bytes @@ zum Gerät %d, vom Gerät %d Bytes
+
+NW_TITLE @@ Network @@ Netzwerk
+NW_MAC @@ MAC address: @@ MAC-Adresse:
+NW_LINK @@ Link: @@ Link:
+NW_UP @@ connected @@ verbunden
+NW_DOWN @@ no network @@ kein Netzwerk
+NW_CURRENT @@ Current: @@ Aktuell:
+NW_BONJOUR @@ Bonjour name: @@ Bonjour-Name:
+NW_DHCP @@ Automatic (DHCP / Auto-IP) @@ Automatisch (DHCP / Auto-IP)
+NW_STATIC @@ Static: @@ Statisch:
+NW_IP @@ IP address @@ IP-Adresse
+NW_MASK @@ Subnet mask @@ Subnetzmaske
+NW_GW @@ Gateway @@ Gateway
+NW_SESSIONS @@ RTP-MIDI sessions in use: @@ Genutzte RTP-MIDI-Sessions:
+NW_OF @@ of %d @@ von %d
+NW_EDIT @@ Edit sessions on the Ports tab (double-click an RTP port). @@ Sessions im Reiter Ports bearbeiten (Doppelklick auf einen RTP-Port).
+NW_BADIP @@ "%s" is not a valid IP address. @@ "%s" ist keine gültige IP-Adresse.
+NW_BADNUM @@ Please enter a number from %d to %d. @@ Bitte eine Zahl von %d bis %d eingeben.
+
+UH_TITLE @@ USB host @@ USB-Host
+UH_DEVICES @@ Connected USB-MIDI devices: @@ Angeschlossene USB-MIDI-Geräte:
+UH_PORTS @@ USB host MIDI ports: @@ USB-Host-MIDI-Ports:
+UH_NODEV @@ (no device connected) @@ (kein Gerät angeschlossen)
+UH_FREE @@ free @@ frei
+UH_AUTO @@ automatic: %s @@ automatisch: %s
+UH_RES @@ reserved: %s @@ reserviert: %s
+UH_RESOFF @@ reserved: %s (absent) @@ reserviert: %s (fehlt)
+UH_RESERVE @@ Reserve @@ Reservieren
+UH_RELEASE @@ Release @@ Freigeben
+UH_DEVPORT @@ Port on device: @@ Port am Gerät:
+UH_COUNT @@ MIDI ports in use: @@ Genutzte MIDI-Ports:
+UH_MULTIMAX @@ Ports per multi-port device: @@ Ports je Mehrport-Gerät:
+UH_MULTIROUTE @@ Route between ports of one device @@ Routing zwischen Ports eines Geräts
+UH_PICK @@ Select a device above and a MIDI port below first. @@ Bitte erst oben ein Gerät und unten einen MIDI-Port wählen.
+UH_ISRES @@ This port is already reserved. Release it first. @@ Dieser Port ist schon reserviert. Bitte erst freigeben.
+UH_NOTRES @@ This port is not reserved. @@ Dieser Port ist nicht reserviert.
+UH_INOUT @@ %d in / %d out @@ %d Ein / %d Aus
+
+UD_TITLE @@ USB device port @@ USB-Device-Port
+UD_CONNECTED @@ Computer connected @@ Computer verbunden
+UD_NOTCONN @@ No computer connected @@ Kein Computer verbunden
+UD_SPEED @@ High-speed (480 Mbit/s) @@ High-Speed (480 Mbit/s)
+UD_FULL @@ Full-speed (12 Mbit/s) @@ Full-Speed (12 Mbit/s)
+UD_PORTS @@ MIDI ports to computer: @@ MIDI-Ports zum Computer:
+
+RS_TITLE @@ Reset settings @@ Einstellungen zurücksetzen
+RS_ENABLE @@ Switch all ports on, running status off @@ Alle Ports an, Running Status aus
+RS_ROUTES @@ Clear all routing @@ Alle Routings löschen
+RS_IN @@ Clear input filters and remaps @@ Eingangsfilter und Remaps löschen
+RS_OUT @@ Clear output filters and remaps @@ Ausgangsfilter und Remaps löschen
+RS_USBH @@ Clear USB host reservations @@ USB-Host-Reservierungen löschen
+RS_ETH @@ Reset RTP-MIDI sessions @@ RTP-MIDI-Sessions zurücksetzen
+RS_HINT @@ Changes the current settings. Save the preset to keep the result. @@ Ändert die aktuellen Einstellungen. Zum Behalten das Preset speichern.
+RS_DO @@ Reset @@ Zurücksetzen
+RS_NOTHING @@ Nothing selected. @@ Nichts ausgewählt.
+
+BK_TITLE @@ Backup to file @@ In Datei sichern
+BK_WHAT @@ What to back up: @@ Was sichern:
+BK_ALL @@ Everything (global settings and all presets) @@ Alles (globale Einstellungen und alle Presets)
+BK_PRESETS @@ All presets @@ Alle Presets
+BK_GLOBAL @@ Global settings only @@ Nur globale Einstellungen
+BK_ONE @@ One preset: @@ Ein Preset:
+BK_GO @@ Backup... @@ Sichern...
+BK_FSEL @@ Save backup as @@ Sicherung speichern unter
+BK_RUN @@ Receiving backup ... chapter %d of %d @@ Empfange Sicherung ... Kapitel %d von %d
+BK_DONE @@ Backup saved: %s (%ld bytes). @@ Sicherung gespeichert: %s (%ld Bytes).
+BK_UNSAVED @@ A backup contains what is stored in the device. The unsaved changes in the current preset are not included. @@ Eine Sicherung enthält, was im Gerät gespeichert ist. Ungespeicherte Änderungen am aktuellen Preset fehlen darin.
+BK_UNSAVEDB @@ Save first|Continue|Cancel @@ Erst speichern|Weiter|Abbruch
+BK_ESC @@ Esc cancels @@ Esc bricht ab
+
+RE_FSEL @@ Restore backup @@ Sicherung wiederherstellen
+RE_BADFILE @@ This is not a mioX backup file. @@ Das ist keine mioX-Sicherungsdatei.
+RE_CONFIRM @@ Restore "%s" (%d messages, %d chapters, %s serial %s)? This overwrites the settings stored in the device. @@ "%s" wiederherstellen (%d Meldungen, %d Kapitel, %s Seriennr. %s)? Das überschreibt die im Gerät gespeicherten Einstellungen.
+RE_OTHERMODEL @@ This backup is from a %s, but the connected device is a %s. @@ Diese Sicherung stammt von einem %s, angeschlossen ist ein %s.
+RE_OTHERDEV @@ This backup is from another device of the same model. @@ Diese Sicherung stammt von einem anderen Gerät desselben Modells.
+RE_DEMO @@ Backups made in demo mode cannot be restored to a real device. @@ Sicherungen aus dem Demo-Modus lassen sich nicht auf ein echtes Gerät übertragen.
+RE_RUN @@ Restoring ... %d of %d @@ Stelle wieder her ... %d von %d
+RE_DONE @@ Restore complete. Reading the configuration again. @@ Wiederherstellung fertig. Lese die Konfiguration neu.
+RE_DEVABORT @@ The device stopped the restore. @@ Das Gerät hat die Wiederherstellung abgebrochen.
+RE_DO @@ Restore|Cancel @@ Wiederherstellen|Abbruch
+
+CN_SEARCH @@ Looking for a mioX device on MIDI ... @@ Suche mioX-Gerät an MIDI ...
+CN_LOADING @@ Reading configuration ... @@ Lese Konfiguration ...
+CN_NOTFOUND @@ No iConnectivity device answered on MIDI. Check: ST MIDI OUT to a mio DIN IN, the DIN OUT of the same pair back to ST MIDI IN, and SysEx must not be filtered on that port. @@ Kein iConnectivity-Gerät hat an MIDI geantwortet. Prüfen: ST MIDI OUT an einen mio DIN IN, der DIN OUT desselben Paars zurück an ST MIDI IN, und SysEx darf an diesem Port nicht gefiltert sein.
+CN_NOTFOUNDB @@ Retry|Demo|Offline @@ Nochmal|Demo|Offline
+CN_BOOTLOADER @@ The device is in bootloader mode. It only takes firmware over its USB port, which the ST does not have. Restart the device in normal mode? @@ Das Gerät ist im Bootloader-Modus. Firmware nimmt es nur über seinen USB-Port an, und den hat der ST nicht. Gerät normal neu starten?
+CN_UNKNOWN @@ Unknown product ID %d. MioST is made for mioXL, mioXM and mioXC. Continue anyway? @@ Unbekannte Produkt-ID %d. MioST ist für mioXL, mioXM und mioXC gedacht. Trotzdem fortfahren?
+CN_LINK @@ Sending or receiving over MIDI failed. @@ Senden oder Empfangen über MIDI ist fehlgeschlagen.
+CN_LOSTB @@ Continue|Offline @@ Weiter|Offline
+CN_LOADB @@ Continue loading|Offline @@ Weiter laden|Offline
+CN_WAIT @@ Waiting for the device to restart ... @@ Warte auf den Neustart des Geräts ...
+
+LT_NOANSWER @@ No valid answer to a request reached the ST. @@ Auf eine Anfrage kam keine gültige Antwort am ST an.
+LT_NOANSWERN @@ No valid answer to a request reached the ST, not even after %d attempts. @@ Auf eine Anfrage kam auch nach %d Versuchen keine gültige Antwort am ST an.
+LT_REQUEST @@ Request: %s. @@ Anfrage: %s.
+LT_RECEIVED @@ Received while waiting: @@ In der Wartezeit empfangen:
+LT_DAMAGED @@ damaged messages %d @@ beschädigte Nachrichten %d
+LT_NOTIFICATIONS @@ change notifications %d @@ Änderungsmeldungen %d
+LT_LATE @@ late answers %d @@ verspätete Antworten %d
+LT_ECHOES @@ own requests echoed back %d @@ eigene Anfragen als Echo %d
+LT_FOREIGN @@ other SysEx %d @@ fremde SysEx %d
+LT_NOTHING @@ Nothing readable arrived while waiting. @@ In der Wartezeit kam nichts Lesbares an.
+
+RQ_CHANNEL @@ read filters and remaps @@ Filter und Remaps lesen
+RQ_PORT @@ read port settings @@ Port-Einstellungen lesen
+RQ_MONITOR @@ read port activity @@ Port-Aktivität lesen
+RQ_MIDIINFO @@ read MIDI port overview @@ MIDI-Port-Übersicht lesen
+RQ_DEVINFO @@ read device info @@ Geräteinfo lesen
+RQ_PRESET @@ read preset data @@ Preset-Daten lesen
+RQ_HW @@ read hardware info @@ Hardware-Info lesen
+RQ_READ @@ read data @@ Daten lesen
+RQ_WRITE @@ write a setting @@ Einstellung schreiben
+RQ_PARMDEF @@ read parameter list @@ Parameterliste lesen
+RQ_CMDDEF @@ read command list @@ Befehlsliste lesen
+RQ_COMMAND @@ device command @@ Gerätebefehl
+RQ_BULK @@ backup or restore transfer @@ Übertragung für Sicherung oder Wiederherstellung
+RQ_PING @@ connection check @@ Verbindungsprüfung
+RQ_OTHER @@ message class 0x%02X @@ Meldungsklasse 0x%02X
+RQ_IN_CHANNEL @@ , channel %d @@ , Kanal %d
+RQ_IN_PRESET @@ , preset %d @@ , Preset %d
+CN_DEMO @@ Demo mode: a simulated mioXL. Nothing is sent to MIDI. @@ Demo-Modus: ein simulierter mioXL. Es wird nichts an MIDI gesendet.
+
+ER_TIMEOUT @@ The device did not answer. @@ Das Gerät hat nicht geantwortet.
+ER_ACK @@ The device refused: %s. @@ Das Gerät hat abgelehnt: %s.
+ER_FILE @@ File error. @@ Dateifehler.
+ER_READ @@ Cannot read %s. @@ Kann %s nicht lesen.
+ER_WRITE @@ Cannot write %s. @@ Kann %s nicht schreiben.
+ER_MEM @@ Not enough memory. @@ Nicht genug Speicher.
+ER_PROTO @@ Unexpected answer from the device. @@ Unerwartete Antwort vom Gerät.
+ER_ABORT @@ Cancelled. @@ Abgebrochen.
+ER_NOTSUP @@ The device does not support this. @@ Das Gerät unterstützt das nicht.
+
+AE_01 @@ malformed message @@ fehlerhafte Meldung
+AE_02 @@ message class not supported @@ Meldungsklasse nicht unterstützt
+AE_03 @@ data class not supported @@ Datenklasse nicht unterstützt
+AE_04 @@ message too large for the device @@ Meldung zu groß für das Gerät
+AE_05 @@ answer too large @@ Antwort zu groß
+AE_06 @@ bad data block length @@ falsche Datenblocklänge
+AE_07 @@ bad data block type @@ falscher Datenblocktyp
+AE_08 @@ bad argument @@ falsches Argument
+AE_09 @@ bad argument value @@ falscher Argumentwert
+AE_0A @@ unknown parameter @@ unbekannter Parameter
+AE_0B @@ value not allowed @@ Wert nicht erlaubt
+AE_0C @@ invalid characters in name @@ ungültige Zeichen im Namen
+AE_0D @@ unknown command @@ unbekannter Befehl
+AE_0E @@ command value not allowed @@ Befehlswert nicht erlaubt
+AE_0F @@ command argument not allowed @@ Befehlsargument nicht erlaubt
+AE_10 @@ required argument missing @@ notwendiges Argument fehlt
+AE_11 @@ unknown sub-ID @@ unbekannte Sub-ID
+AE_12 @@ sub-ID value not allowed @@ Sub-ID-Wert nicht erlaubt
+AE_13 @@ command failed @@ Befehl fehlgeschlagen
+AE_UNKNOWN @@ error %d @@ Fehler %d
+
+LO_WARN @@ MioST talks to the device through this port (%s). This change would cut the connection, and you would need USB and Auracle to undo it. Apply anyway? @@ MioST spricht über diesen Port (%s) mit dem Gerät. Diese Änderung würde die Verbindung kappen, rückgängig nur noch per USB und Auracle. Trotzdem anwenden?
+LO_WARNB @@ Cancel|Apply @@ Abbruch|Anwenden
+
+QU_UNSAVED @@ Preset %d "%s" has unsaved changes. They stay active in the device until it is switched off. @@ Preset %d "%s" hat ungespeicherte Änderungen. Sie bleiben im Gerät aktiv, bis es ausgeschaltet wird.
+QU_UNSAVEDB @@ Save|Quit|Cancel @@ Speichern|Beenden|Abbruch
+
+RB_NEEDED @@ Some changes only take effect after the device restarts. Save and restart now? @@ Einige Änderungen wirken erst nach einem Neustart des Geräts. Jetzt speichern und neu starten?
+RB_NEEDEDB @@ Later|Restart @@ Später|Neustart
+
+CF_REBOOT @@ Restart the device now? Unsaved changes are lost. @@ Gerät jetzt neu starten? Ungespeicherte Änderungen gehen verloren.
+CF_REBOOTB @@ Restart|Cancel @@ Neustart|Abbruch
+CF_FACTORY @@ Erase ALL settings and presets and return to factory defaults? @@ ALLE Einstellungen und Presets löschen und Werkseinstellungen laden?
+CF_FACTORY2 @@ Really? This cannot be undone. A backup first is a good idea. @@ Wirklich? Das lässt sich nicht rückgängig machen. Vorher sichern ist eine gute Idee.
+CF_FACTORYB @@ Erase|Cancel @@ Löschen|Abbruch
+CF_BOOTLOADER @@ Restart into bootloader mode? The device only takes firmware over its USB port, so MioST cannot update it from the ST. @@ In den Bootloader neu starten? Firmware nimmt das Gerät nur über seinen USB-Port an, MioST kann sie vom ST aus nicht aktualisieren.
+CF_SHUTDOWN @@ Switch the device off? It can only be switched on again at the device. @@ Gerät ausschalten? Es lässt sich nur am Gerät wieder einschalten.
+CF_SHUTDOWNB @@ Switch off|Cancel @@ Ausschalten|Abbruch
+CF_OFFLINE @@ The device was switched off. @@ Das Gerät wurde ausgeschaltet.
+
+AB_TITLE @@ MioST @@ MioST
+AB_LINE1 @@ Configurator for iConnectivity mioXL, mioXM and mioXC @@ Konfigurator für iConnectivity mioXL, mioXM und mioXC
+AB_LINE2 @@ on the Atari ST/STe, over DIN MIDI. @@ auf dem Atari ST/STe, über DIN-MIDI.
+AB_LINE3 @@ Protocol: Common System Exclusive Commands TNG 1b15 @@ Protokoll: Common System Exclusive Commands TNG 1b15
+AB_LINE4 @@ Not affiliated with iConnectivity. @@ Kein Produkt von iConnectivity.
+
+PG_WORKING @@ Working ... @@ Bitte warten ...
