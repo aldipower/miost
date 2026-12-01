@@ -11,6 +11,7 @@ Connect the Atari's MIDI OUT to a DIN IN on the mio, and the DIN OUT of the **sa
 port pair** back to the Atari's MIDI IN. That port must not filter SysEx. MioST
 warns before any change that would cut its own connection, such as switching off
 that port's input or output, filtering SysEx on it, or making the port inactive.
+Tested with a real mioXL on an STe.
 
 ## What it does
 
@@ -112,8 +113,8 @@ Source overview:
 
 ## Notes on the protocol
 
-These points come from checking the spec against
-[mioctl](https://codeberg.org/pmatilai/mioctl), which was reverse-engineered from Auracle traffic:
+These points come from comparing the spec with the source code of
+[mioctl](https://codeberg.org/pmatilai/mioctl):
 
 - **Errors in the spec examples:** some message lengths are wrong (GetParmVal generic 0x10 should be 13; HardwareInfo
   GetParmVal 0x0E should be 15), two NumParmValBlock counts are wrong, the AMP example contains 0x80, and the
@@ -121,11 +122,9 @@ These points come from checking the spec against
   itself, and it reads RetCmdDef both ways.
 - **Filters and remaps need the feature flags:** they only work when the matching bits in PortFeatureFlags are
   set. MioST sets and clears these bits itself and leaves the AMP bit alone.
-- **Two things only real hardware can confirm:**
-  - whether the mio accepts configuration on a DIN port (the spec allows it);
-  - the order of Note Off/Note On in filters and remaps. The spec says bit 0 / sub-ID 1 is Note Off; mioctl
-    has them the other way round. MioST follows the spec. To check, block only Note Off and see what passes.
-- **mioctl bugs MioST avoids:** `--dynamic` sets the static IP mode; static IPs whose first byte is below 16
+- **Note Off/Note On order in filters and remaps:** the spec says bit 0 / sub-ID 1 is Note Off; mioctl
+  has them the other way round. MioST follows the spec. To check, block only Note Off and see what passes.
+- **Where MioST differs from mioctl:** `--dynamic` sets the static IP mode; static IPs whose first byte is below 16
   are encoded in 4 instead of 5 bytes; device commands are sent with data class 0x01.
 
 ## Not included
